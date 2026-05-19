@@ -1,0 +1,42 @@
+{% extends "admin/layout.html" %}
+{% block title %}报名管理{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>报名信息列表</h2>
+    <span class="badge bg-primary fs-6">{{ admissions|length }} 条记录</span>
+</div>
+<div class="table-responsive">
+    <table class="table table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>学生姓名</th>
+                <th>家长电话</th>
+                <th>邮箱</th>
+                <th>年级</th>
+                <th>留言</th>
+                <th>报名时间</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for a in admissions %}
+            <tr>
+                <td>{{ a.id }}</td>
+                <td>{{ a.student_name }}</td>
+                <td>{{ a.parent_phone }}</td>
+                <td>{{ a.email or '' }}</td>
+                <td>{{ a.grade }}</td>
+                <td>{{ a.message|truncate(20) }}</td>
+                <td>{{ a.created_at }}</td>
+                <td>
+                    <a href="{{ url_for('delete_admission', admission_id=a.id) }}" class="btn btn-sm btn-danger" onclick="return confirm('确定删除这条记录吗？')">删除</a>
+                </td>
+            </tr>
+            {% else %}
+            <tr><td colspan="8" class="text-center">暂无报名数据</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

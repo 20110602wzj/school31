@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}首页{% endblock %}
+{% block content %}
+<div class="hero text-center">
+    <h1 class="display-3 fw-bold">西安市第三十一中学</h1>
+    <p class="lead">厚德 博学 笃行 创新</p>
+</div>
+
+<div class="container mt-5">
+    <div class="row text-center g-4">
+        <div class="col-md-4">
+            <div class="p-4 border rounded shadow-sm h-100">
+                <i class="bi bi-book feature-icon mb-3"></i>
+                <h4>优质教学</h4>
+                <p class="text-muted">省市区骨干教师占比60%，连续多年中考成绩全区前列</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 border rounded shadow-sm h-100">
+                <i class="bi bi-palette feature-icon mb-3"></i>
+                <h4>多彩社团</h4>
+                <p class="text-muted">机器人、书法、民乐等20余个社团，人人有特长</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 border rounded shadow-sm h-100">
+                <i class="bi bi-tree feature-icon mb-3"></i>
+                <h4>美丽校园</h4>
+                <p class="text-muted">园林式校园，智慧教室全覆盖，标准运动场</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <h2 class="mb-3">新闻动态</h2>
+    <div class="list-group">
+        <a href="#" class="list-group-item list-group-item-action">我校获评“西安市新优质学校”称号 <span class="badge bg-primary float-end">2025-05-01</span></a>
+        <a href="#" class="list-group-item list-group-item-action">2025年校园科技节圆满举行 <span class="badge bg-primary float-end">2025-04-20</span></a>
+        <a href="#" class="list-group-item list-group-item-action">初三年级百日誓师大会 <span class="badge bg-primary float-end">2025-03-10</span></a>
+    </div>
+</div>
+{% endblock %}

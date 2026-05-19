@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}招生报名{% endblock %}
+{% block content %}
+<div class="container mt-5">
+    <h2>2025年秋季新生预报名</h2>
+    <p>填写以下表单，学校招生办会尽快与您联系（本信息仅用于招生）。</p>
+    <div class="row">
+        <div class="col-md-8">
+            <form method="POST">
+                <div class="mb-3">
+                    <label class="form-label">学生姓名 *</label>
+                    <input type="text" name="student_name" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">家长电话 *</label>
+                    <input type="tel" name="parent_phone" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">电子邮箱</label>
+                    <input type="email" name="email" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">预报年级</label>
+                    <select name="grade" class="form-select">
+                        <option>七年级</option>
+                        <option>八年级（插班）</option>
+                        <option>九年级（插班）</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">备注信息</label>
+                    <textarea name="message" class="form-control" rows="3" placeholder="获奖情况、特长等"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg">提交报名</button>
+            </form>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5>报名须知</h5>
+                    <ul>
+                        <li>招生对象：2025年小学应届毕业生</li>
+                        <li>报名时间：即日起至8月20日</li>
+                        <li>咨询电话：029-88888888</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}联系方式{% endblock %}
+{% block content %}
+<div class="container mt-5">
+    <h2>联系我们</h2>
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <p><i class="bi bi-geo-alt-fill me-2"></i>陕西省西安市××区××路××号</p>
+            <p><i class="bi bi-telephone-fill me-2"></i>招生办：029-88888888</p>
+            <p><i class="bi bi-envelope-fill me-2"></i>邮箱：admission@31school.cn</p>
+            <img src="https://picsum.photos/id/210/500/300" class="img-fluid rounded mt-3" alt="校园位置">
+        </div>
+        <div class="col-md-6">
+            <h4>给我们留言</h4>
+            <form>
+                <input class="form-control mb-2" placeholder="姓名">
+                <input class="form-control mb-2" placeholder="邮箱">
+                <textarea class="form-control mb-2" rows="4" placeholder="留言内容"></textarea>
+                <button class="btn btn-primary" type="button">发送</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
